@@ -26,27 +26,27 @@
     .rule{height:3px;width:86px;border-radius:4px;background:linear-gradient(90deg,var(--gold),#ff6672);margin:28px 0 42px}
     .sectionline{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px;color:#aab8ca;font-size:10px;font-weight:950;letter-spacing:1.7px}
     .count{color:var(--gold);font-size:9px}
-    .games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
     .game{position:relative;overflow:hidden;min-height:330px;border-radius:25px;padding:25px;border:1px solid #ffffff20;background:linear-gradient(145deg,#171d29,#111722);display:flex;flex-direction:column;transition:transform .22s,border-color .22s,box-shadow .22s}
     .game:hover{transform:translateY(-5px);box-shadow:0 20px 55px #0005}
     .game:before{content:"";position:absolute;width:270px;height:270px;border-radius:50%;filter:blur(75px);opacity:.18;right:-115px;top:-130px;pointer-events:none}
     .mercy{border-color:#6b3b45}.mercy:before{background:#ff4658}.mercy:hover{border-color:#ff6672}
-    .zero{border-color:#586c8b;background:linear-gradient(145deg,#19263a,#111a2a)}.zero:before{background:#ffd36b}.zero:hover{border-color:#ffd36b}
+    .zero{border-color:#586c8b;background:linear-gradient(145deg,#19263a,#111a2a)}.zero:before{background:#ffd36b}.zero:hover{border-color:#ffd36b}.flip{border-color:#76508b;background:linear-gradient(145deg,#281d37,#111a2a)}.flip:before{background:#b18bff}.flip:hover{border-color:#b18bff}
     .cardtop{display:flex;align-items:center;justify-content:space-between;position:relative}
     .gameicon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:22px;font-weight:1000}
     .mercy .gameicon{background:#48252e;color:#ff8790}
-    .zero .gameicon{background:#f4d57f;color:#172238}
+    .zero .gameicon{background:#f4d57f;color:#172238}.flip .gameicon{background:linear-gradient(135deg,#e85a87,#8563d5);color:white}
     .pill{font-size:8px;letter-spacing:1.2px;font-weight:950;padding:8px 10px;border-radius:9px}
     .mercy .pill{color:#ff9da5;background:#47262e}
-    .zero .pill{color:#ffdf8a;background:#403923}
+    .zero .pill{color:#ffdf8a;background:#403923}.flip .pill{color:#d8c3ff;background:#392c50}
     h2{position:relative;font-size:31px;letter-spacing:-1px;margin:28px 0 10px}
     .mercy h2 em{font-style:normal;color:var(--red)}
-    .zero h2 em{font-style:normal;color:var(--gold)}
+    .zero h2 em{font-style:normal;color:var(--gold)}.flip h2 em{font-style:normal;color:#c5a6ff}
     .desc{position:relative;color:#aab8ca;font-size:12px;line-height:1.8;max-width:410px;margin:0}
     .features{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
     .features span{font-size:9px;color:#b8c5d6;padding:7px 9px;border-radius:8px;background:#ffffff0a;border:1px solid #ffffff10}
     .launch{position:relative;margin-top:auto;padding-top:22px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;font-size:10px;font-weight:950;letter-spacing:1.3px}
-    .mercy .launch{color:#ff8790}.zero .launch{color:var(--gold)}
+    .mercy .launch{color:#ff8790}.zero .launch{color:var(--gold)}.flip .launch{color:#c5a6ff}
     .launch .arrow{font-size:22px;transition:transform .2s}
     .launch:hover .arrow{transform:translate(4px,-3px)}
     .note{display:flex;gap:13px;align-items:flex-start;padding:17px 19px;border:1px solid #ffffff13;background:#ffffff08;border-radius:16px;margin-top:20px}
@@ -54,6 +54,7 @@
     .notetitle{font-size:9px;font-weight:950;letter-spacing:1.2px}
     .notetext{font-size:10px;line-height:1.7;color:#8f9db1;margin-top:4px}
     footer{border-top:1px solid #ffffff12;padding:20px 0 26px;color:#74839a;font-size:9px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:980px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:700px){header{height:72px}.wrap{width:min(100% - 28px,560px)}main{padding:50px 0 36px}.games{grid-template-columns:1fr}.game{min-height:305px;padding:22px}h1{letter-spacing:-1.8px}.live{font-size:8px;padding:7px 9px}.sectionline{font-size:9px}}
     @media(prefers-reduced-motion:reduce){*{transition:none!important}}
   </style>
@@ -67,11 +68,11 @@
     <div class="live"><span class="dot"></span> ALLE SPIELE BEREIT</div>
   </header>
   <main class="wrap">
-    <div class="eyebrow">EIN STARTPUNKT. ZWEI SPIELWELTEN.</div>
+    <div class="eyebrow">EIN STARTPUNKT. DREI SPIELWELTEN.</div>
     <h1>Welches UNO<br>spielst du heute?</h1>
-    <p class="lead">Wähle deine Variante und starte direkt dein gewohntes Spiel. Beide Spiele behalten ihre eigenen Funktionen, Regeln und gespeicherten Spielstände.</p>
+    <p class="lead">Wähle deine Variante und starte direkt dein gewohntes Spiel. Alle drei Spiele behalten ihre eigenen Funktionen, Regeln und gespeicherten Spielstände.</p>
     <div class="rule"></div>
-    <div class="sectionline"><span>SPIELVARIANTEN</span><span class="count">02 · VERFÜGBAR</span></div>
+    <div class="sectionline"><span>SPIELVARIANTEN</span><span class="count">03 · VERFÜGBAR</span></div>
     <section class="games" aria-label="UNO-Spielvarianten">
       <article class="game mercy">
         <div class="cardtop"><div class="gameicon">✕</div><div class="pill">PUNKTE & STRATEGIE</div></div>
@@ -86,6 +87,13 @@
         <p class="desc">Der clevere Spielzettel: Punkte pro Runde eintragen, Kartenpaare im Blick behalten und nach neun Runden den Sieger ermitteln.</p>
         <div class="features"><span>Bis zu 12 Spieler</span><span>9 Runden</span><span>Automatische Wertung</span><span>Regeln</span></div>
         <a class="launch" href="https://cranklixx-del.github.io/uno-zero/" target="_blank" rel="noopener noreferrer"><span>UNO ZERO STARTEN</span><span class="arrow">↗</span></a>
+      </article>
+      <article class="game flip">
+        <div class="cardtop"><div class="gameicon">↻</div><div class="pill">DOPPELSEITIGES KARTENSPIEL</div></div>
+        <h2>UNO <em>FLIP</em></h2>
+        <p class="desc">Das komplette Kartenspiel mit milder und wilder Seite, Flip-Karten, Farbwahl, Sonderaktionen und lokalem Mehrspieler-Modus.</p>
+        <div class="features"><span>2–10 Spieler</span><span>112 Karten</span><span>Milde & wilde Seite</span><span>Herausforderungen</span></div>
+        <a class="launch" href="https://cranklixx-del.github.io/uno-flip/" target="_blank" rel="noopener noreferrer"><span>UNO FLIP STARTEN</span><span class="arrow">↗</span></a>
       </article>
     </section>
     <aside class="note"><div class="noteicon">✦</div><div><div class="notetitle">DEINE SPIELE BLEIBEN GETRENNT</div><div class="notetext">Die Auswahl öffnet die jeweilige bestehende Website. Es wird nichts zusammengelegt oder überschrieben – deine Spielstände und Einstellungen bleiben in den einzelnen Spielen erhalten.</div></div></aside>
